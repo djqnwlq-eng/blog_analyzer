@@ -1,0 +1,15 @@
+{
+  "name": "blog-analyzer",
+  "version": "1.0.0",
+  "description": "블로그 URL에서 본문을 추출하고 AI로 상품 소구점을 분석하는 웹 앱",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cheerio": "^1.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}
